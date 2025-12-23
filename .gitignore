@@ -1,0 +1,22 @@
+# API Keys
+.env
+.env.local
+
+# Android
+/android/key.properties
+/android/local.properties
+
+# iOS
+/ios/Runner/GoogleService-Info.plist
+
+# Build
+/build/
+/.dart_tool/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

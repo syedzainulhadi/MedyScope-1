@@ -1,0 +1,61 @@
+name: medyscope
+description: A medical assistant app with OCR, chatbot & medicine search.
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # Environment Variables
+  flutter_dotenv: ^5.1.0
+  
+  # UI Components
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  
+  # Image Picker & OCR
+  image_picker: ^1.0.5
+  google_mlkit_text_recognition: ^0.11.0
+  
+  # PDF Generation
+  pdf: ^3.10.7
+  path_provider: ^2.1.1
+  permission_handler: ^11.1.0
+  
+  # URL Launcher
+  url_launcher: ^6.2.2
+  
+  # Loading Indicators
+  flutter_spinkit: ^5.2.0
+
+  # NEW ADDITIONS FOR UI
+  google_fonts: ^6.1.0          # Custom fonts
+  animate_do: ^3.1.2            # Animations
+  lottie: ^3.0.0                # Lottie animations
+  flutter_animate: ^4.3.0       # More animations
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0         # REQUIRED for analysis_options.yaml
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/.env
+    - assets/images/
+    - assets/icons/
+    - assets/logo/              # NEW - for logo
+    - assets/animations/        # NEW - for Lottie files
+    - assets/data/
